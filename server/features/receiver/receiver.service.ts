@@ -17,7 +17,7 @@ type ReceiverPayload = {
 };
 
 const receivers = new Map<string, Receiver>();
-const DEFAULT_ACCEPT_MIME_TYPES = ["application/octet-stream"];
+const DEFAULT_ACCEPT_MIME_TYPES = ["*/*"];
 const MAX_RECEIVER_FILE_SIZE_MB = 10_240;
 
 const cleanText = (value: unknown, field: string, maxLength = 80) => {
